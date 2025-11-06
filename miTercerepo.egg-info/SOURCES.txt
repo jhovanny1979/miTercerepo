@@ -1,0 +1,7 @@
+README.md
+setup.py
+miTercerepo.egg-info/PKG-INFO
+miTercerepo.egg-info/SOURCES.txt
+miTercerepo.egg-info/dependency_links.txt
+miTercerepo.egg-info/top_level.txt
+mitercerepo/__init__.py
